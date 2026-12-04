@@ -1,12 +1,13 @@
-<h1 align="center">Kaa</h1>Gece stüdyosu. Ay ışığı masadaki terminale vuruyor. Rafta programlama dillerini temsil eden kitaplar, halıda uyuyan bir kedi var.
-Joakim Beijar · @kaa
-Gündüz HappySignals’ta yazılım geliştiriyorum. Geceleri kendi projelerimle uğraşıyorum. Aşağıdaki iki projede aynı işi iki uçtan ele aldım: euro madeni paralarının fotoğraflarını etiketlemek ve ortaya çıkan veri kümesini paylaşmak.
-Proje	Ne içeriyor?
-coins-labeler	Madeni para fotoğraflarını etiketlemek için Electron ve VueJS ile yazılmış bir araç.
-coins-dataset	Euro madeni paralarının değerlerine göre sınıflandırılmış fotoğrafları.
-horse	JavaScript ile yazılmış bir atlama oyunu.
+# Kaan Hamitler
 
+![Kaan’ın piksel stüdyosu. Monitörde projeleri, sağdaki rafta kullandığı teknolojiler ve halıda uyuyan bir kedi görünüyor.](./studio.svg)
 
-Profil özeti · 36 herkese açık depo · Bu depolarda toplam 56 yıldız.
+Frontend geliştiricisiyim. React, TypeScript ve Tailwind CSS ile farklı ekran boyutlarına uyum sağlayan arayüzler geliştiriyorum.
 
-Tüm depolar · Katkı takvimi
+| Proje | Açıklama |
+| --- | --- |
+| [workspace-dashboard](https://github.com/Kaan-Developer/workspace-dashboard) | React ve TypeScript ile geliştirdiğim çalışma alanı panosu. |
+| [Portfolio](https://github.com/Kaan-Developer/Portfolio) | Projelerimi sergilediğim kişisel portfolyo sitem. |
+| [Portfolio-v1](https://github.com/Kaan-Developer/Portfolio-v1) | Portfolyomun önceki sürümü. |
+
+[Tüm depolarım](https://github.com/Kaan-Developer?tab=repositories) · [Katkı takvimim](https://github.com/Kaan-Developer#js-contribution-activity)

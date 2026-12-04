@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="1280" height="540" role="img" aria-labelledby="title desc">
+  <title id="title">Kaan’ın gece stüdyosu</title>
+  <desc id="desc">Ay ışığında bir oda. Terminalde üç depo adı var. Sağdaki rafta dil kitapları, çizgili halıda uyuyan bir kedi duruyor.</desc>
+  <defs>
+    <pattern id="wall" width="18" height="9" patternUnits="userSpaceOnUse">
+      <rect width="18" height="9" fill="#25364a"/><path d="M2 3h2m10 4h1" stroke="#2c4054"/>
+    </pattern>
+    <pattern id="boards" width="94" height="18" patternUnits="userSpaceOnUse">
+      <rect width="94" height="18" fill="#58423f"/><path d="M0 0h94M0 9h94M18 0v9m50 0v9" stroke="#40333a"/>
+      <path d="M29 4h21m23 10h13" stroke="#70524b"/>
+    </pattern>
+    <g id="book"><rect width="10" height="29"/><path d="M2 4h6m-6 20h6" stroke="#192c3a" opacity=".65"/></g>
+  </defs>
+  <g shape-rendering="crispEdges">
+    <rect width="640" height="270" fill="#16222f"/><rect x="6" y="6" width="628" height="214" fill="url(#wall)"/>
+    <path d="M6 211h628v7H6z" fill="#142735"/><path d="M6 218h628v46H6z" fill="url(#boards)"/>
+    <!-- Window recess and distant rooftops -->
+    <rect x="24" y="32" width="151" height="116" fill="#162431"/><rect x="30" y="38" width="139" height="102" fill="#182e50"/>
+    <path d="M30 100h139v40H30z" fill="#29466a"/><path d="M30 125h13v-12h10v5h11v-19h6v-5h6v11h8v16h11v-10h12v8h9v-17h13v12h12v-7h11v13h17v20H30z" fill="#152d43"/>
+    <path d="M68 67h4v7h6v4h9v-3h4v5h-4v4H73v-3h-6v-5h-3v-6h4z" fill="#ffdfa1"/>
+    <path d="M46 54h2v2h-2zm71 20h2v2h-2zm33-21h2v2h-2zm-98 45h2v2h-2z" fill="#c3e4e9"/>
+    <path d="M132 60h2v6h-2zm-2 2h6v2h-6z" fill="#fff0c6"><animate attributeName="opacity" values="1;.4;1" dur="5s" repeatCount="indefinite"/></path>
+    <path d="M97 38h5v102h-5zM30 90h139v4H30z" fill="#38485a"/><path d="M20 143h160v5H20z" fill="#c28a60"/><path d="M23 148h154v4H23z" fill="#624743"/>
+    <!-- Pots and leaves -->
+    <path d="M61 207h35v7H61zm4 7h27v16H65z" fill="#bf7457"/><path d="M75 176h4v31h-4z" fill="#6eae87"/>
+    <path d="M77 190h-9v-4H58v-9h12v4h7zm2-9v-10h8v-6h9v11h-7v5zm0 18v-8h12v-5h9v9h-9v4z" fill="#7ebc91"/>
+    <!-- Nameplate, desk and terminal -->
+    <path d="M238 24h158v31H238z" fill="#142632"/><path d="M241 22h152v28H241z" fill="#e8cda2"/>
+    <path d="M245 26h3v3h-3zm141 17h3v3h-3z" fill="#996c55"/>
+    <rect x="235" y="76" width="173" height="87" fill="#182633"/><rect x="238" y="73" width="167" height="86" fill="#69818a"/>
+    <rect x="243" y="78" width="157" height="73" fill="#102c34"/><path d="M242 78h159v11H242z" fill="#28424a"/>
+    <path d="M247 82h3v3h-3zm6 0h3v3h-3zm6 0h3v3h-3z" fill="#d9b282"/>
+    <path d="M307 159h26v9h-26zm-14 9h54v4h-54z" fill="#647981"/>
+    <path d="M184 172h267v5H184z" fill="#d8a172"/><path d="M184 177h267v7H184zm8 7h10v40h-10zm241 0h10v40h-10z" fill="#805a4b"/>
+    <path d="M179 171h32v-3h-13V122h-4v46h-15z" fill="#ab8372"/><path d="M184 113h22v5h4v7h-30v-7h4z" fill="#f1bb73"/>
+    <path d="M180 125h30l15 45h-61z" fill="#efc77a" opacity=".12"/>
+    <path d="M414 157h14v15h-14zm14 2h7v9h-7v-3h4v-3h-4z" fill="#ece1bc"/>
+    <!-- Books indexed by language and a wall clock -->
+    <circle cx="549" cy="49" r="20" fill="#162633"/><circle cx="549" cy="48" r="15" fill="#ead9b6"/>
+    <path d="M549 38v10l7 4" fill="none" stroke="#394149" stroke-width="2"/>
+    <g transform="translate(483 94)">
+      <use href="#book" fill="#d8ab61"/><use href="#book" x="12" fill="#73a9a6"/><use href="#book" x="24" fill="#b087a0"/>
+      <use href="#book" x="36" fill="#de896c"/><use href="#book" x="48" fill="#789fc1"/>
+    </g>
+    <path d="M475 124h116v5H475z" fill="#b98b6a"/><path d="M478 129h109v3H478z" fill="#584946"/>
+    <!-- Striped rug and sleeping cat -->
+    <path d="M461 226h119v3h5v11h-5v3H461v-3h-5v-11h5z" fill="#758e91"/>
+    <path d="M466 229h3v11h-3zm8 0h2v11h-2zm92 0h2v11h-2zm7 0h3v11h-3z" fill="#b8c2ae"/>
+    <path d="M486 222h7v-6h24v3h9v-8h4v4h8v-4h4v16h-5v4h-45v-3h-11v-4h5z" fill="#d99866"/>
+    <path d="M493 220h5v5h14v3h-19zm34 1h4v2h-4zm8 0h4v2h-4z" fill="#8b5850"/>
+  </g>
+  <g font-family="monospace">
+    <text x="317" y="42" fill="#243541" text-anchor="middle" font-size="16" font-weight="bold" letter-spacing="2">KAAN / STUDIO</text>
+    <g font-size="9" fill="#9dd5ba"><text x="251" y="103">$ ls repos/</text><text x="251" y="116">workspace-dashboard</text><text x="251" y="129">Portfolio</text><text x="251" y="142">Portfolio-v1</text></g>
+    <path d="M319 141h6" stroke="#e8cf90" stroke-width="2"><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1.6s" repeatCount="indefinite"/></path>
+    <text x="478" y="149" font-size="9" fill="#cbddd9">REACT · TS · TAILWIND</text>
+    <text x="545" y="202" fill="#c8d6d7" font-size="9">z<animate attributeName="y" values="202;198;202" dur="4s" repeatCount="indefinite"/></text>
+  </g>
+</svg>
