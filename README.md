@@ -1,6 +1,6 @@
 # Kaan Hamitler
 
-![Kaan’ın piksel stüdyosu. Monitörde projeleri, sağdaki rafta kullandığı teknolojiler ve halıda uyuyan bir kedi görünüyor.](./studio.svg)
+![Kaan’ın piksel stüdyosu. Monitörde projeleri, sağdaki rafta kullandığı teknolojiler ve halıda uyuyan bir kedi görünüyor.](./studio.gif)
 
 Frontend geliştiricisiyim. React, TypeScript ve Tailwind CSS ile farklı ekran boyutlarına uyum sağlayan arayüzler geliştiriyorum.
 
