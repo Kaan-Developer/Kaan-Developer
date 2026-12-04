@@ -10,4 +10,4 @@ Frontend geliştiricisiyim. React, TypeScript ve Tailwind CSS ile farklı ekran 
 | [Portfolio](https://github.com/Kaan-Developer/Portfolio) | Projelerimi sergilediğim kişisel portfolyo sitem. |
 | [Portfolio-v1](https://github.com/Kaan-Developer/Portfolio-v1) | Portfolyomun önceki sürümü. |
 
-[Tüm depolarım](https://github.com/Kaan-Developer?tab=repositories) · [Katkı takvimim](https://github.com/Kaan-Developer#js-contribution-activity)
+[Tüm depolarım](https://github.com/Kaan-Developer?tab=repositories) · [Katkı takvimim](https://github.com/Kaan-Developer#js-contribution-activity-description)
