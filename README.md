@@ -1,46 +1,40 @@
-<div align="center">
-
-# Hey, I'm Kaan Hamitler 👋
-### Frontend Developer
-
-![Kaan's pixel studio](./studio.gif)
-
-Frontend geliştiricisiyim. **React**, **TypeScript** ve **Tailwind CSS** ile modern, hızlı ve farklı ekran boyutlarına uyum sağlayan arayüzler geliştiriyorum.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Kaan--Developer-181717?style=for-the-badge&logo=github)](https://github.com/Kaan-Developer)
-
+<div align="left">
+  <h1>Kaan Hamitler</h1>
+  <p><strong>Frontend Developer</strong> — Building fast, responsive, and clean web interfaces with React, TypeScript, and Tailwind CSS.</p>
 </div>
 
 ---
 
-### 🛠️ Tech Stack
+### About
+
+- Focused on component-driven UI architecture, responsive design, and smooth user experiences.
+- Experienced in taking web applications from interface design to full-stack integration and containerized deployment.
+- Currently building and refining **CS2-HUB** and my personal developer portfolio.
+
+---
+
+### Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[CS2-HUB](https://github.com/kaan-developer/CS2-HUB)** | Full-stack web platform built with a modern component architecture, backend API integration, and database management. | `React` `Tailwind CSS` `Node.js` `Express` `Supabase` `Docker` |
+| **[Developer Portfolio](https://github.com/kaan-developer)** | Minimalist personal portfolio showcasing selected frontend builds, UI engineering, and responsive layouts. | `React` `TypeScript` `Tailwind CSS` `Vite` |
+
+---
+
+### Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,html,css,vite,git,github,vscode" alt="Tech Stack" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,vite,nodejs,express,supabase,docker,git,vscode" alt="Tech Stack" />
+  </a>
 </p>
 
 ---
 
-### 📌 Featured Projects
+### GitHub Activity
 
-| Proje | Açıklama |
-| --- | --- |
-| [**repo-filter-app**](https://github.com/Kaan-Developer/repo-filter-app) | React, TypeScript ve Tailwind CSS ile GitHub repolarını arama ve filtreleme uygulaması. |
-| [**workspace-dashboard**](https://github.com/Kaan-Developer/workspace-dashboard) | React ve TypeScript ile geliştirdiğim çalışma alanı panosu. |
-| [**Portfolio**](https://github.com/Kaan-Developer/Portfolio) | Projelerimi sergilediğim kişisel portfolyo sitem. |
-| [**Portfolio-v1**](https://github.com/Kaan-Developer/Portfolio-v1) | Portfolyomun önceki sürümü. |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Kaan-Developer&show_icons=true&hide_border=true&theme=transparent&title_color=0071e3&icon_color=0071e3" alt="Kaan-Developer GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaan-Developer&layout=compact&hide_border=true&theme=transparent&title_color=0071e3" alt="Top Languages" />
-</div>
-
-<div align="center">
-
-[Tüm depolarım](https://github.com/Kaan-Developer?tab=repositories) · [Katkı takvimim](https://github.com/Kaan-Developer#js-contribution-activity-description)
-
-</div>
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kaan-developer&show_icons=true&hide_border=true&bg_color=00000000&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8" alt="Kaan's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaan-developer&layout=compact&hide_border=true&bg_color=00000000&title_color=38bdf8&text_color=94a3b8" alt="Top Languages" />
+</p>
