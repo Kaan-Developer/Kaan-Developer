@@ -1,40 +1,28 @@
-<div align="left">
-  <h1>Kaan Hamitler</h1>
-  <p><strong>Frontend Developer</strong> — Building fast, responsive, and clean web interfaces with React, TypeScript, and Tailwind CSS.</p>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=kaan-developer&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F249432689%3Fu%3D8803a34249ec5d8c1afd00b6ffc974d9efa0708c%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=kaan-developer&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F249432689%3Fu%3D8803a34249ec5d8c1afd00b6ffc974d9efa0708c%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Kaan Hamitler's projects" />
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=kaan-developer&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=kaan-developer&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-### About
+<a href="https://github.com/kaan-developer">GitHub</a>
 
-- Focused on component-driven UI architecture, responsive design, and smooth user experiences.
-- Experienced in taking web applications from interface design to full-stack integration and containerized deployment.
-- Currently building and refining **CS2-HUB** and my personal developer portfolio.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=kaan-developer&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=kaan-developer&mode=dark&v=2026-11-11" width="100%" alt="About Kaan Hamitler: I don’t follow the path, I create it. | Frontend Developer" />
+</picture>
 
----
+### Up close
 
-### Featured Projects
+<a href="https://github.com/Kaan-Developer/Portfolio-v2"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=kaan-developer&i=0&r=Portfolio-v2&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=kaan-developer&i=0&r=Portfolio-v2&mode=dark&v=2026-11-11" width="49%" alt="Portfolio-v2: My personal portfolio website built with React, TypeScript, and Tailwind CSS." /></picture></a> <a href="https://github.com/Kaan-Developer/Kaan-Developer"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=kaan-developer&i=1&r=Kaan-Developer&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=kaan-developer&i=1&r=Kaan-Developer&mode=dark&v=2026-11-11" width="49%" alt="Kaan-Developer: Frontend Developer building clean, responsive interfaces with React, TypeScript, and Tailwind CSS — growing into fullstack development." /></picture></a>
+<a href="https://github.com/Kaan-Developer/workspace-dashboard"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=kaan-developer&i=2&r=workspace-dashboard&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=kaan-developer&i=2&r=workspace-dashboard&mode=dark&v=2026-11-11" width="49%" alt="workspace-dashboard: A responsive workspace dashboard built with React, TypeScript, and Tailwind CSS." /></picture></a> <a href="https://github.com/Kaan-Developer/Portfolio-v1"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=kaan-developer&i=3&r=Portfolio-v1&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=kaan-developer&i=3&r=Portfolio-v1&mode=dark&v=2026-11-11" width="49%" alt="Portfolio-v1: Personal portfolio built with React, TypeScript &amp; Tailwind — showcasing my frontend learning journey." /></picture></a>
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[CS2-HUB](https://github.com/kaan-developer/CS2-HUB)** | Full-stack web platform built with a modern component architecture, backend API integration, and database management. | `React` `Tailwind CSS` `Node.js` `Express` `Supabase` `Docker` |
-| **[Developer Portfolio](https://github.com/kaan-developer)** | Minimalist personal portfolio showcasing selected frontend builds, UI engineering, and responsive layouts. | `React` `TypeScript` `Tailwind CSS` `Vite` |
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=kaan-developer&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=kaan-developer&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
----
-
-### Tech Stack
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,vite,nodejs,express,supabase,docker,git,vscode" alt="Tech Stack" />
-  </a>
-</p>
-
----
-
-### GitHub Activity
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kaan-developer&show_icons=true&hide_border=true&bg_color=00000000&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8" alt="Kaan's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaan-developer&layout=compact&hide_border=true&bg_color=00000000&title_color=38bdf8&text_color=94a3b8" alt="Top Languages" />
-</p>
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
